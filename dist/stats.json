@@ -1,10 +1,10 @@
 {
-  "rules_block": 250807,
+  "rules_block": 250738,
   "rules_exception": 324,
-  "core_domains": 139472,
-  "reference_domains": 197828,
+  "core_domains": 142098,
+  "reference_domains": 198310,
   "estimated_dnslibs_mib_with_reference": 6.85,
-  "pihole_candidates": 351888,
+  "pihole_candidates": 351593,
   "cap": 260000,
   "cap_reached_at_votes": 1,
   "psl_dropped": [
@@ -22,6 +22,7 @@
     "cloudflare-ipfs.com",
     "cprapid.com",
     "dfirma.pl",
+    "dkonto.pl",
     "dnsking.ch",
     "dnsup.net",
     "dyndns-at-home.com",
@@ -92,7 +93,7 @@
     "webhop.me",
     "workers.dev"
   ],
-  "psl_dropped_count": 83,
+  "psl_dropped_count": 84,
   "auto_unblocked_protected_hosts": [],
   "must_block_not_blocked": [],
   "protected_still_blocked": [],
@@ -104,17 +105,17 @@
     },
     "AdGuard DNS filter (built into the app, not repeated here)": {
       "status": "ok",
-      "block": 197828,
+      "block": 198310,
       "allow": 11
     },
     "AdGuard Mobile Ads filter": {
       "status": "ok",
-      "block": 927,
+      "block": 930,
       "allow": 1
     },
     "HaGeZi Multi PRO": {
       "status": "ok",
-      "block": 227641,
+      "block": 227181,
       "allow": 0
     },
     "HaGeZi Apple native trackers": {
@@ -129,7 +130,7 @@
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt": {
       "status": "ok",
-      "block": 50920,
+      "block": 51025,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts": {
@@ -169,7 +170,7 @@
     },
     "Firebog ticked (Pi-hole): https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext": {
       "status": "ok",
-      "block": 3569,
+      "block": 3572,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/UncheckyAds/hosts": {
@@ -224,7 +225,7 @@
     },
     "Firebog ticked (Pi-hole): https://phishing.army/download/phishing_army_blocklist_extended.txt": {
       "status": "ok",
-      "block": 147122,
+      "block": 146981,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt": {
@@ -247,7 +248,7 @@
     },
     "Firebog ticked (Pi-hole): https://lists.cyberhost.uk/malware.txt": {
       "status": "ok",
-      "block": 102384,
+      "block": 102705,
       "allow": 0
     },
     "Our exceptions": {
