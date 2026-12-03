@@ -1,10 +1,10 @@
 {
-  "rules_block": 250738,
+  "rules_block": 250722,
   "rules_exception": 324,
-  "core_domains": 142098,
-  "reference_domains": 198310,
+  "core_domains": 140396,
+  "reference_domains": 198210,
   "estimated_dnslibs_mib_with_reference": 6.85,
-  "pihole_candidates": 351593,
+  "pihole_candidates": 350720,
   "cap": 260000,
   "cap_reached_at_votes": 1,
   "psl_dropped": [
@@ -29,6 +29,8 @@
     "dyndns-work.com",
     "dynserv.org",
     "dynuddns.net",
+    "ec.cc",
+    "eu.cc",
     "ewp.live",
     "fastvps-server.com",
     "for-some.biz",
@@ -51,6 +53,7 @@
     "from-sd.com",
     "from-wv.com",
     "groks-the.info",
+    "gu.cc",
     "hicam.net",
     "is-a-chef.net",
     "is-a-conservative.com",
@@ -71,6 +74,7 @@
     "mochausercontent.com",
     "myiphost.com",
     "mypi.co",
+    "mysynology.net",
     "nflfan.org",
     "now-dns.net",
     "now-dns.org",
@@ -81,6 +85,7 @@
     "pisz.pl",
     "redirectme.net",
     "ru.com",
+    "sa.com",
     "saves-the-whales.com",
     "sells-it.net",
     "servebbs.net",
@@ -91,9 +96,10 @@
     "tcp4.me",
     "vpndns.net",
     "webhop.me",
-    "workers.dev"
+    "workers.dev",
+    "za.com"
   ],
-  "psl_dropped_count": 84,
+  "psl_dropped_count": 90,
   "auto_unblocked_protected_hosts": [],
   "must_block_not_blocked": [],
   "protected_still_blocked": [],
@@ -105,17 +111,17 @@
     },
     "AdGuard DNS filter (built into the app, not repeated here)": {
       "status": "ok",
-      "block": 198310,
+      "block": 198210,
       "allow": 11
     },
     "AdGuard Mobile Ads filter": {
       "status": "ok",
-      "block": 930,
+      "block": 900,
       "allow": 1
     },
     "HaGeZi Multi PRO": {
       "status": "ok",
-      "block": 227181,
+      "block": 224393,
       "allow": 0
     },
     "HaGeZi Apple native trackers": {
@@ -125,12 +131,12 @@
     },
     "StevenBlack Unified (Pi-hole default)": {
       "status": "ok",
-      "block": 80615,
+      "block": 80607,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt": {
       "status": "ok",
-      "block": 51025,
+      "block": 51009,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts": {
@@ -170,7 +176,7 @@
     },
     "Firebog ticked (Pi-hole): https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext": {
       "status": "ok",
-      "block": 3572,
+      "block": 3579,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/UncheckyAds/hosts": {
@@ -225,7 +231,7 @@
     },
     "Firebog ticked (Pi-hole): https://phishing.army/download/phishing_army_blocklist_extended.txt": {
       "status": "ok",
-      "block": 146981,
+      "block": 146916,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt": {
@@ -248,7 +254,7 @@
     },
     "Firebog ticked (Pi-hole): https://lists.cyberhost.uk/malware.txt": {
       "status": "ok",
-      "block": 102705,
+      "block": 102874,
       "allow": 0
     },
     "Our exceptions": {
