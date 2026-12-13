@@ -1,10 +1,10 @@
 {
-  "rules_block": 250942,
+  "rules_block": 250932,
   "rules_exception": 324,
-  "core_domains": 149337,
-  "reference_domains": 202472,
+  "core_domains": 148711,
+  "reference_domains": 202751,
   "estimated_dnslibs_mib_with_reference": 6.92,
-  "pihole_candidates": 364029,
+  "pihole_candidates": 364185,
   "cap": 260000,
   "cap_reached_at_votes": 1,
   "psl_dropped": [
@@ -74,7 +74,6 @@
     "mochausercontent.com",
     "myiphost.com",
     "mypi.co",
-    "mysynology.net",
     "nflfan.org",
     "now-dns.net",
     "now-dns.org",
@@ -99,7 +98,7 @@
     "workers.dev",
     "za.com"
   ],
-  "psl_dropped_count": 90,
+  "psl_dropped_count": 89,
   "auto_unblocked_protected_hosts": [],
   "must_block_not_blocked": [],
   "protected_still_blocked": [],
@@ -111,7 +110,7 @@
     },
     "AdGuard DNS filter (built into the app, not repeated here)": {
       "status": "ok",
-      "block": 202472,
+      "block": 202751,
       "allow": 11
     },
     "AdGuard Mobile Ads filter": {
@@ -121,7 +120,7 @@
     },
     "HaGeZi Multi PRO": {
       "status": "ok",
-      "block": 234969,
+      "block": 233781,
       "allow": 0
     },
     "HaGeZi Apple native trackers": {
@@ -136,7 +135,7 @@
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt": {
       "status": "ok",
-      "block": 61920,
+      "block": 61279,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts": {
@@ -231,7 +230,7 @@
     },
     "Firebog ticked (Pi-hole): https://phishing.army/download/phishing_army_blocklist_extended.txt": {
       "status": "ok",
-      "block": 150869,
+      "block": 149719,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt": {
@@ -254,7 +253,7 @@
     },
     "Firebog ticked (Pi-hole): https://lists.cyberhost.uk/malware.txt": {
       "status": "ok",
-      "block": 104042,
+      "block": 104188,
       "allow": 0
     },
     "Our exceptions": {
