@@ -1,10 +1,10 @@
 {
-  "rules_block": 250952,
+  "rules_block": 250963,
   "rules_exception": 324,
-  "core_domains": 148939,
-  "reference_domains": 205012,
+  "core_domains": 148267,
+  "reference_domains": 205350,
   "estimated_dnslibs_mib_with_reference": 6.96,
-  "pihole_candidates": 365335,
+  "pihole_candidates": 363638,
   "cap": 260000,
   "cap_reached_at_votes": 1,
   "psl_dropped": [
@@ -110,17 +110,17 @@
     },
     "AdGuard DNS filter (built into the app, not repeated here)": {
       "status": "ok",
-      "block": 205012,
+      "block": 205350,
       "allow": 11
     },
     "AdGuard Mobile Ads filter": {
       "status": "ok",
-      "block": 901,
+      "block": 902,
       "allow": 1
     },
     "HaGeZi Multi PRO": {
       "status": "ok",
-      "block": 237143,
+      "block": 237484,
       "allow": 0
     },
     "HaGeZi Apple native trackers": {
@@ -135,7 +135,7 @@
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt": {
       "status": "ok",
-      "block": 60961,
+      "block": 61693,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts": {
@@ -150,7 +150,7 @@
     },
     "Firebog ticked (Pi-hole): https://adaway.org/hosts.txt": {
       "status": "ok",
-      "block": 6540,
+      "block": 6538,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://v.firebog.net/hosts/AdguardDNS.txt": {
@@ -230,7 +230,7 @@
     },
     "Firebog ticked (Pi-hole): https://phishing.army/download/phishing_army_blocklist_extended.txt": {
       "status": "ok",
-      "block": 150230,
+      "block": 150257,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt": {
@@ -253,7 +253,7 @@
     },
     "Firebog ticked (Pi-hole): https://lists.cyberhost.uk/malware.txt": {
       "status": "ok",
-      "block": 104599,
+      "block": 104737,
       "allow": 0
     },
     "Our exceptions": {
