@@ -1,12 +1,12 @@
 {
-  "rules_block": 251029,
-  "rules_exception": 321,
-  "core_domains": 148376,
-  "reference_domains": 207758,
+  "rules_block": 250878,
+  "rules_exception": 324,
+  "core_domains": 149066,
+  "reference_domains": 207765,
   "estimated_dnslibs_mib_with_reference": 7.0,
-  "pihole_candidates": 502034,
+  "pihole_candidates": 486364,
   "cap": 260000,
-  "cap_reached_at_votes": 2,
+  "cap_reached_at_votes": 1,
   "psl_dropped": [
     "0emm.com",
     "16-b.it",
@@ -107,17 +107,17 @@
     },
     "AdGuard DNS filter (built into the app, not repeated here)": {
       "status": "ok",
-      "block": 207758,
+      "block": 207765,
       "allow": 11
     },
     "AdGuard Mobile Ads filter": {
       "status": "ok",
-      "block": 913,
+      "block": 914,
       "allow": 1
     },
     "HaGeZi Multi PRO": {
       "status": "ok",
-      "block": 239320,
+      "block": 239886,
       "allow": 0
     },
     "HaGeZi Apple native trackers": {
@@ -132,7 +132,7 @@
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/PolishFiltersTeam/KADhosts/master/KADhosts.txt": {
       "status": "ok",
-      "block": 54463,
+      "block": 54473,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts": {
@@ -152,12 +152,12 @@
     },
     "Firebog ticked (Pi-hole): https://v.firebog.net/hosts/AdguardDNS.txt": {
       "status": "ok",
-      "block": 207289,
+      "block": 207992,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://v.firebog.net/hosts/Admiral.txt": {
       "status": "ok",
-      "block": 1623,
+      "block": 1622,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt": {
@@ -167,7 +167,7 @@
     },
     "Firebog ticked (Pi-hole): https://v.firebog.net/hosts/Easylist.txt": {
       "status": "ok",
-      "block": 49784,
+      "block": 50435,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://pgl.yoyo.org/adservers/serverlist.php?hostformat=hosts&showintro=0&mimetype=plaintext": {
@@ -187,7 +187,7 @@
     },
     "Firebog ticked (Pi-hole): https://v.firebog.net/hosts/Easyprivacy.txt": {
       "status": "ok",
-      "block": 43678,
+      "block": 43697,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://v.firebog.net/hosts/Prigent-Ads.txt": {
@@ -227,7 +227,7 @@
     },
     "Firebog ticked (Pi-hole): https://phishing.army/download/phishing_army_blocklist_extended.txt": {
       "status": "ok",
-      "block": 149178,
+      "block": 0,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://gitlab.com/quidsup/notrack-blocklists/raw/master/notrack-malware.txt": {
@@ -247,12 +247,12 @@
     },
     "Firebog ticked (Pi-hole): https://lists.cyberhost.uk/malware.txt": {
       "status": "ok",
-      "block": 108296,
+      "block": 108780,
       "allow": 0
     },
     "Firebog ticked (Pi-hole): https://netapi.com/api2/?method=compromised&dataset_type=url&format=hosts": {
       "status": "ok",
-      "block": 286497,
+      "block": 286410,
       "allow": 0
     },
     "Our exceptions": {
